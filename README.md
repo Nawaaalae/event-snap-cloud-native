@@ -24,4 +24,4 @@ Users access the Event Snap WordPress website through Azure App Service. Uploade
 
 ## Architecture Diagram
 
-![Event Snap Architecture](eventsnap_architecture_diagram.png)
+![Event Snap Architecture](Articloud.png)
